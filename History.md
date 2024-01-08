@@ -1,5 +1,4 @@
 ## History
-***
 
 In this tab, a rudimentary way of viewing past results can be found here.
 
